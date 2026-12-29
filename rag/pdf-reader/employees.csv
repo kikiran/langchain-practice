@@ -1,0 +1,16 @@
+employee_id,first_name,last_name,email,department,job_title,salary,hire_date,location,manager_id
+1001,Aarav,Sharma,aarav.sharma@example.com,Engineering,Engineering Manager,125000,2019-03-15,Bengaluru,
+1002,Priya,Patel,priya.patel@example.com,Engineering,Senior Software Engineer,105000,2020-07-01,Bengaluru,1001
+1003,Liam,O'Connor,liam.oconnor@example.com,Engineering,Software Engineer,85000,2022-01-10,Remote,1001
+1004,Maya,Lin,maya.lin@example.com,Product,Product Manager,115000,2021-05-20,Hyderabad,
+1005,Rohan,Verma,rohan.verma@example.com,Product,UX Designer,82000,2022-09-12,Hyderabad,1004
+1006,Sophia,Martinez,sophia.martinez@example.com,Sales,Sales Director,130000,2018-11-05,Mumbai,
+1007,Vikram,Reddy,vikram.reddy@example.com,Sales,Account Executive,78000,2023-02-14,Mumbai,1006
+1008,Emma,Johnson,emma.johnson@example.com,HR,HR Manager,92000,2020-04-18,Bengaluru,
+1009,Karthik,Nair,karthik.nair@example.com,Finance,Financial Analyst,76000,2021-11-30,Chennai,
+1010,Zoe,Kim,zoe.kim@example.com,Marketing,Marketing Specialist,70000,2023-06-22,Remote,
+1011,Ananya,Iyer,ananya.iyer@example.com,Engineering,Data Engineer,98000,2021-08-19,Bengaluru,1001
+1012,Daniel,Brooks,daniel.brooks@example.com,Sales,Sales Representative,65000,2024-03-04,Mumbai,1006
+1013,Neha,Gupta,neha.gupta@example.com,HR,Recruiter,68000,2023-09-25,Bengaluru,1008
+1014,Lucas,Silva,lucas.silva@example.com,Finance,Accountant,72000,2022-04-11,Chennai,1009
+1015,Divya,Menon,divya.menon@example.com,Marketing,Content Strategist,74000,2024-01-15,Hyderabad,1010
